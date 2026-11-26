@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153b30">
+  <meta name="description" content="Ruang belajar digital 35 bab ilmu sharaf Matan al-Bina wa al-Asas dengan visualisasi 3D, audio Arab, dan kuis 4 level.">
+  <title>Matan Bina — Ruang Belajar 35 Bab Sharaf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-track"><span id="progress"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Matan Bina beranda">
+      <span class="brand-mark">ب</span>
+      <span><strong>MATAN BINA</strong><small>RUANG BELAJAR SHARAF</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#materi">35 Bab &amp; 3D</a>
+      <a href="#latihan">Latihan</a>
+      <button class="nav-pill" id="toggle-harakat-btn" type="button">Harakat: ON</button>
+      <a class="nav-cta" href="#materi">Mulai belajar <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> MATAN AL-BINĀ' WA AL-ASĀS • 35 BAB LENGKAP</div>
+        <h1 class="reveal-words">Pahami pola kata, <em>kuasai</em> bahasa Arab.</h1>
+        <p class="hero-lead">Ruang belajar digital yang tenang dan terarah untuk menguasai 35 bab wazan sharaf—dilengkapi visualisasi 3D huruf tambahan, audio pelafalan Arab, mode gundul, dan kuis 4 level.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#materi">Jelajahi 35 bab <span>↗</span></a>
+          <a class="text-link" href="#latihan">Langsung ke kuis <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div class="avatar-stack"><i>ف</i><i>ع</i><i>ل</i></div>
+          <span>5 Fase Bertahap • Progres tersimpan otomatis</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Ilustrasi lembar belajar sharaf">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-note note-top">
+          <span class="note-label">WAZAN</span>
+          <strong class="ar-inline" lang="ar" dir="rtl" id="hero-wazan-note">فَعَلَ</strong>
+        </div>
+        <div class="book-card">
+          <div class="book-topline"><span>مَتْنُ الْبِنَاءِ</span><span id="hero-bab-counter">01 / 35</span></div>
+          <div class="book-arabic" lang="ar" dir="rtl" id="hero-book-arabic">فَعَلَ<br><span>يَفْعُلُ</span></div>
+          <div class="book-rule"></div>
+          <div class="book-bottom"><span>35 BAB SHARAF</span><span class="book-seal">ب</span></div>
+        </div>
+        <div class="floating-note note-bottom">
+          <span class="note-check">✓</span>
+          <span><b>Visual 3D &amp; Audio</b><small>5 Fase • 4 Level Kuis</small></span>
+        </div>
+        <div class="hero-spark spark-a">✳</div>
+        <div class="hero-spark spark-b">✦</div>
+      </div>
+
+      <div class="hero-bottomline">
+        <span>01 — KURIKULUM TERSTRUKTUR 5 FASE</span>
+        <span>SCROLL UNTUK MENJELAJAHI ↓</span>
+      </div>
+    </section>
+
+    <!-- 01 / PENGANTAR -->
+    <section class="intro section-shell" id="tentang">
+      <div class="section-kicker">01 / PENGANTAR</div>
+      <div class="intro-grid">
+        <h2 class="reveal-words">Bahasa Arab punya pola. <em>Temukan logikanya.</em></h2>
+        <div class="intro-text">
+          <p>Ilmu sharaf membantu kita membaca pola perubahan bentuk dan makna kata. Melalui 35 bab dalam <em>Matan al-Binā'</em>, kita membedakan huruf asli (<i>ف - ع - ل</i>) dari huruf tambahan (<i>ziyādah</i>) secara sistematis.</p>
+          <p>Halaman ini menyatukan tampilan baca yang tenang dengan alat peraga 3D interaktif dan latihan bertingkat agar pemahaman benar-benar melekat.</p>
+          <a class="underlined-link" href="#materi">Buka ruang belajar <span>↗</span></a>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div><strong>35</strong><span>Bab lengkap Matan al-Binā'</span></div>
+        <div><strong>05</strong><span>Fase belajar bertahap</span></div>
+        <div><strong>04</strong><span>Level kuis &amp; radar bab lemah</span></div>
+      </div>
+    </section>
+
+    <!-- 02 / RUANG BELAJAR (35 BAB + 3D INTEGRATED) -->
+    <section class="learning-section" id="materi">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker light-kicker">02 / RUANG BELAJAR 35 BAB</div>
+            <h2 class="reveal-words">Mulai dari satu <em>pola.</em></h2>
+          </div>
+          <p>Pilih fase dan bab untuk melihat wazan, ciri imbuhan, faedah makna, pelafalan audio, serta struktur huruf 3D.</p>
+        </div>
+
+        <!-- Phase Tabs & Search -->
+        <div class="learning-toolbar">
+          <div class="phase-tabs" id="phase-tabs" role="tablist" aria-label="Pilih fase materi"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search-bab" class="search-dark" placeholder="Cari bab, wazan, faedah..." aria-label="Cari bab">
+          </div>
+        </div>
+
+        <!-- Phase progress bar -->
+        <div class="phase-progress-wrap">
+          <span id="phase-desc">Fase 1 — 6 Bab Tsulātsī Mujarrad</span>
+          <div class="phase-meter">
+            <span id="phase-mastery-label">Penguasaan: 0%</span>
+            <div class="meter-track"><i id="phase-mastery-bar" style="width:0%"></i></div>
+          </div>
+        </div>
+
+        <div class="learning-layout">
+          <!-- Left: Scrollable chapter list -->
+          <aside class="chapter-panel">
+            <div class="panel-heading">
+              <span>DAFTAR BAB</span>
+              <span class="panel-count" id="panel-count">01—06</span>
+            </div>
+            <div class="chapter-list" id="chapter-list" data-lenis-prevent></div>
+            <div class="panel-foot" id="panel-foot">PILIH BAB UNTUK MELIHAT DETAIL &amp; 3D</div>
+          </aside>
+
+          <!-- Right: Editorial Lesson Card + Integrated 3D Stage -->
+          <article class="lesson-card" id="lesson-card">
+            <div class="lesson-top">
+              <span class="lesson-tag" id="lesson-phase-tag">FASE 1 • TSULĀTSĪ MUJARRAD</span>
+              <div class="lesson-top-right">
+                <span class="mastery-chip" id="lesson-mastery">Penguasaan 0%</span>
+                <span class="lesson-number" id="lesson-number">01 / 35</span>
+              </div>
+            </div>
+
+            <div class="lesson-content">
+              <div class="lesson-head-row">
+                <div>
+                  <p class="lesson-overline" id="lesson-overline">BAB 1 • +0 HURUF TAMBAHAN</p>
+                  <h3 id="lesson-title">Fa'ala — <em>Yaf'ulu</em></h3>
+                </div>
+                <div class="lesson-action-pills">
+                  <button class="mini-btn" id="lesson-audio-btn" type="button">🔊 Audio</button>
+                  <button class="mini-btn mini-btn-accent" id="toggle-3d-btn" type="button">🧊 Visual 3D</button>
+                </div>
+              </div>
+
+              <!-- Arabic Wazan & Mauzun Showcase -->
+              <div class="arabic-example" id="arabic-example">
+                <div class="ar-col">
+                  <small>MAUZŪN (CONTOH)</small>
+                  <span class="ar-main" lang="ar" dir="rtl" id="lesson-mauzun">نَصَرَ — يَنْصُرُ</span>
+                </div>
+                <div class="ar-divider"></div>
+                <div class="ar-col">
+                  <small>WAZAN (POLA)</small>
+                  <span class="ar-sub" lang="ar" dir="rtl" id="lesson-wazan">فَعَلَ — يَفْعُلُ</span>
+                </div>
+              </div>
+
+              <!-- Compact 3D Stage (Visible by default or toggleable, pauses when off-screen) -->
+              <div class="stage-3d-box" id="stage-3d-box">
+                <div class="stage-3d-header">
+                  <span class="stage-3d-title">KERANGKA 3D HURUF ASLI &amp; ZIYĀDAH <small>(geser untuk memutar)</small></span>
+                  <button class="stage-flip-btn" id="flip-3d-btn" type="button">↻ Balik: Wazan ↔ Mauzūn</button>
+                </div>
+                <div id="canvas-3d-wrap" aria-label="Visualisasi 3D huruf wazan dan tambahan"></div>
+                <div class="stage-3d-legend">
+                  <span><i class="swatch swatch-root"></i>Huruf Asli (ف - ع - ل)</span>
+                  <span><i class="swatch swatch-extra"></i>Huruf Tambahan (Ziyādah)</span>
+                  <span class="stage-mode-tag" id="stage-mode-tag">Mode: Wazan</span>
+                </div>
+              </div>
+
+              <!-- Structured Details -->
+              <div class="lesson-details">
+                <div class="detail-item">
+                  <span>CIRI BENTUK</span>
+                  <p id="lesson-ciri">Māḍī fatḥah 'ain, muḍāri' ḍammah 'ain</p>
+                </div>
+                <div class="detail-item">
+                  <span>FAEDAH BINA'</span>
+                  <p id="lesson-faedah">Umumnya muta'addī, terkadang lāzim</p>
+                </div>
+              </div>
+
+              <div class="lesson-note">
+                <span>✦</span>
+                <div>
+                  <small class="note-kicker">CONTOH KALIMAT</small>
+                  <p class="ar-sentence" lang="ar" dir="rtl" id="lesson-sentence">نَصَرَ زَيْدٌ عَمْرًا</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lesson-footer">
+              <button id="prev-lesson" type="button"><span>←</span> Bab sebelumnya</button>
+              <span class="footer-hint">MATAN AL-BINĀ'</span>
+              <button id="next-lesson" type="button">Bab berikutnya <span>→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / CEK PEMAHAMAN (KUIS 4 LEVEL + RADAR BAB LEMAH) -->
+    <section class="practice section-shell" id="latihan">
+      <div class="practice-copy">
+        <div class="section-kicker">03 / CEK PEMAHAMAN</div>
+        <h2 class="reveal-words">Sedikit latihan, <em>lebih melekat.</em></h2>
+        <p>Uji penguasaan 35 bab lewat 4 level soal bertingkat. Bab yang sering keliru otomatis masuk ke radar ulang.</p>
+
+        <div class="score-strip">
+          <div class="score-box"><small>SKOR</small><strong id="stat-score">0</strong></div>
+          <div class="score-box"><small>STREAK</small><strong id="stat-streak">0</strong></div>
+          <div class="score-box"><small>LEVEL</small><strong id="stat-level">1</strong></div>
+        </div>
+
+        <div class="radar-panel">
+          <div class="radar-head">
+            <span>RADAR BAB PERLU DIULANG</span>
+            <button class="radar-action" id="review-weak-btn" type="button">🔁 Mode Ulang</button>
+          </div>
+          <div class="weak-list" id="weak-bab-list">
+            <span class="weak-empty">Belum ada bab lemah. Mulai kuis untuk melacak penguasaan.</span>
+          </div>
+          <button class="reset-link" id="reset-progress-btn" type="button">Atur ulang progres</button>
+        </div>
+      </div>
+
+      <div class="quiz-card">
+        <div class="quiz-top">
+          <span id="quiz-level-badge">LEVEL 1 • WAZAN &amp; MAUZŪN</span>
+          <button class="quiz-audio-btn" id="quiz-audio-btn" type="button">🔊 Audio Soal</button>
+        </div>
+
+        <div class="quiz-levels" role="group" aria-label="Pilih level kuis">
+          <button class="qlevel-btn active" data-qlevel="1" type="button">Lvl 1: Wazan</button>
+          <button class="qlevel-btn" data-qlevel="2" type="button">Lvl 2: Ciri</button>
+          <button class="qlevel-btn" data-qlevel="3" type="button">Lvl 3: Faedah</button>
+          <button class="qlevel-btn" data-qlevel="4" type="button">Lvl 4: Gundul</button>
+        </div>
+
+        <h3 id="quiz-question">Memuat pertanyaan...</h3>
+        <div class="quiz-arabic-prompt" lang="ar" dir="rtl" id="quiz-arabic-prompt"></div>
+
+        <div class="quiz-options" id="quiz-options"></div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite">Pilih satu jawaban untuk memeriksa pemahamanmu.</p>
+
+        <div class="quiz-bottom-bar">
+          <span class="quiz-rule-hint">+10 s.d. +25 poin • Bonus streak • -3 jika salah</span>
+          <button class="button button-primary button-sm" id="next-question-btn" type="button">Soal berikutnya <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <div class="closing-inner">
+        <span class="closing-ornament">✳</span>
+        <p>LANGKAH KECIL HARI INI</p>
+        <h2 class="reveal-words">Satu pola dipahami. <em>Ilmu bertambah.</em></h2>
+        <a href="#home" class="button button-light">Kembali ke atas <span>↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">ب</span>
+      <span><strong>MATAN BINA</strong><small>RUANG BELAJAR SHARAF</small></span>
+    </a>
+    <span>35 Bab Matan al-Binā' • Visual 3D &amp; Kuis 4 Level</span>
+    <span>© 2026</span>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
